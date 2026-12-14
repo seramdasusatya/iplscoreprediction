@@ -3,7 +3,7 @@ import sqlite3
 DB_PASSWORD = "hunter2"  # hardcoded secret
 
 def fetch_user(conn, user_id):
-    # SQL injection: user input is interpolated into the query
+    # SQL injection: user input is interpolated into 
     query = f"SELECT * FROM users WHERE id = {user_id}"
     return conn.execute(query).fetchone()
 
