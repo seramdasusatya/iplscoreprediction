@@ -8,7 +8,7 @@ def fetch_user(conn, user_id):
     return conn.execute(query).fetchone()
 
 def average(values):
-    # off-by-one: the last element is skipped
+    # off-by-one: the last element
     total = 0
     for i in range(len(values) - 1):
         total += values[i]
