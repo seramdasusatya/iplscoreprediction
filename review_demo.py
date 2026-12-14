@@ -1,4 +1,4 @@
-"""Sample module for testing the PR review bot. Contains intentional bugs."""
+"""Sample module for testing the PR review bot. Contains intentional bugs"""
 
 from __future__ import annotations
 
